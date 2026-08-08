@@ -1,10 +1,6 @@
 Delta Internal Medicine Group – Self-hosted static site
 =======================================================
 
-This is a clean, accessible recreation of https://www.shawmedical.ca/
-suitable for hosting on any ordinary web server (Apache, Nginx, Netlify,
-GitHub Pages, Cloudflare Pages, etc.). No Squarespace or monthly fees required.
-
 Files
 -----
 index.html          Home page
@@ -17,13 +13,6 @@ images/             Place your images here
 Images expected
 ---------------
 images/robert1.jpg    Main portrait (used on home + practice) – already included
-images/robert2.webp   Secondary photo (you supply)
-images/robert3.webp   Tertiary photo (you supply)
-
-The original public portrait from the Squarespace site has been downloaded
-and saved as images/robert1.jpg. Add robert2.webp and robert3.webp yourself
-(or rename/replace). Missing images simply show a broken-image icon; the rest
-of the page remains fully usable.
 
 Accessibility (ADA / WCAG 2.1)
 ------------------------------
@@ -35,13 +24,6 @@ Accessibility (ADA / WCAG 2.1)
 - Descriptive alt text on images
 - aria-current on active nav items
 - Mobile-friendly viewport & responsive layout
-
-How to host
------------
-1. Upload the entire "shawmedical" folder to your web server document root
-   (or a subfolder).
-2. Point your domain (or a subdomain) at that folder.
-3. Done. No build step, no database, no Node.js required.
 
 Optional improvements you can make later
 ----------------------------------------
